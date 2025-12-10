@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.AssemblyInfo.cs
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.sourcelink.json
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\bin\Debug\net8.0\lababa4.exe
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\bin\Debug\net8.0\lababa4.deps.json
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\bin\Debug\net8.0\lababa4.runtimeconfig.json
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\bin\Debug\net8.0\lababa4.dll
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\bin\Debug\net8.0\lababa4.pdb
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.dll
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\refint\lababa4.dll
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.pdb
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\lababa4.genruntimeconfig.cache
+C:\Users\Admin\Desktop\-',ИВТ,'-\-',ПрАкТиКуМ,'-\Lababa3\lababa4\obj\Debug\net8.0\ref\lababa4.dll
